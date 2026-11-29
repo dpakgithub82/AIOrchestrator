@@ -5,7 +5,7 @@ using EnterpriseAI.Contracts.Abstractions;
 using EnterpriseAI.Repositories;
 using EnterpriseAI.Services.DependencyInjection;
 using Microsoft.Identity.Web;
-
+using EnterpriseAI.Api;
 var builder = WebApplication.CreateBuilder(args);
 
 // ---- Azure Key Vault (secrets such as AzureOpenAI:ApiKey) - enabled when KeyVault:Uri is configured ----
